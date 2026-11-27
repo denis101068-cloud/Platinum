@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="color-scheme" content="dark" />
+  <title>Nebula Editor</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --panel: #080808;
+      --text: #f5f5f5;
+      --line: rgba(255, 255, 255, 0.14);
+      --neon: #eaf6ff;
+      --editor-font-size: 13px;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html,
+    body {
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      overscroll-behavior: none;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
+      overflow: hidden;
+    }
+
+    #app {
+      position: fixed;
+      inset: 0;
+      height: 100%;
+      width: 100%;
+      background:
+        radial-gradient(120% 80% at 80% -10%, rgba(234, 246, 255, 0.035), transparent 60%),
+        #000;
+    }
+
+    .cm-editor {
+      height: 100%;
+      outline: none;
+    }
+
+    .cm-editor.cm-focused {
+      outline: none;
+    }
+
+    .cm-scroller {
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .cm-scroller::-webkit-scrollbar {
+      display: none;
+    }
+
+    .cm-tooltip-autocomplete {
+      max-height: 40vh;
+    }
+
+    .cm-tooltip-autocomplete ul {
+      max-height: 40vh;
+      overflow-y: auto;
+      padding: 4px;
+    }
+
+    .cm-tooltip-autocomplete ul li {
+      padding: 7px 9px;
+      border-radius: 8px;
+    }
+
+    .cm-panel.cm-search label {
+      color: rgba(245, 245, 245, 0.6);
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .cm-panel.cm-search input[type="checkbox"] {
+      accent-color: #eaf6ff;
+      width: 14px;
+      height: 14px;
+      flex: 0 0 auto;
+    }
+
+    .cm-panel.cm-search br {
+      display: none;
+    }
+
+    .cm-button {
+      background-image: none !important;
+    }
+
+    .cm-textfield {
+      font-family: "JetBrains Mono", monospace !important;
+    }
+
+    .cm-selectionBackground {
+      border-radius: 2px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+/*__BUNDLE__*/
+  </script>
+</body>
+</html>
